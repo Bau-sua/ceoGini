@@ -2,6 +2,8 @@
 
 Script CLI en Python que descarga automáticamente los datos oficiales del coeficiente de Gini del INDEC (Argentina) desde datos.gob.ar, los normaliza y genera un archivo Excel listo para usar.
 
+> **Status: COMPLETED** ✅ — June 2026
+
 ## ¿Qué hace?
 
 CoeGini automatiza el proceso de obtener los datos del Gini:
